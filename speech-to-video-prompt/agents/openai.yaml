@@ -1,0 +1,4 @@
+interface:
+  display_name: "口播转视频提示词"
+  short_description: "确定叙事主体，拆分口播并生成 Seedance 2.0 提示词"
+  default_prompt: "Use $speech-to-video-prompt 先确认是否有指定人类主角，再确定全片核心叙事主体，将口播拆成不超过15秒且属于同一条影片的镜头组，并为每组生成 Seedance 2.0 视频提示词。"
