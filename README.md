@@ -35,3 +35,7 @@ speech-to-video-prompt/
     ├── director-analysis-contract.md
     └── video-prompt-compiler-contract.md
 ```
+
+## 许可证
+
+本项目采用 [MIT License](LICENSE)，允许使用、修改和传播。
